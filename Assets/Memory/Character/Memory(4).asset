@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MemoryData
   memoryName: Memory(4)
   memoryDetails: Memory(4)
+  obtained: 1
