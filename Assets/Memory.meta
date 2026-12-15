@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/Memory.meta
 guid: 3ba763688a3404c4188d85cec989203c
+========
+guid: de1782b292e19324ebdd30bb260c9382
+>>>>>>>> 83ab4e79c7473af47c03698eee3f4be7dc741ca8:Assets/Image.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
